@@ -1,4 +1,4 @@
-const CACHE='grizzlies-github-pages-20261130-v8-game-on-ice';
+const CACHE='grizzlies-github-pages-20261130-v9-game-on-ice-goalie';
 const ASSETS=['./','./index.html','./coach-guide.html','./manifest.webmanifest','./icon.svg','./icon-192.png','./icon-512.png','./hockey-canada-u7-u9-catalog.json','./hc-follow-your-pass-layout.png'];
 const staticUrls=new Set(ASSETS.map(p=>new URL(p,self.registration.scope).href));
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));
