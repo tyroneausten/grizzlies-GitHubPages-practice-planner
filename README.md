@@ -28,3 +28,9 @@ The app continues to use Supabase directly for shared drills, practices, and dri
 ## Hockey Canada source PDFs
 
 GitHub Pages cannot run the former Netlify PDF proxy. The app now attempts to load Hockey Canada's official PDF directly in the browser. If Hockey Canada's server blocks that browser request, use the drill's **Source** link to open the official PDF instead.
+
+## Game Manager
+
+This build adds an opt-in private Game Manager. It is hidden unless the signed-in user has an explicit access grant in Supabase. The private database setup is distributed separately to the authorized coach; never commit roster data or private SQL to this repository. Game records are not part of the shared practice library or its local exports. The Game Manager needs an internet connection.
+
+After deploying the update, hard-refresh the app and reopen it on installed mobile devices to activate the updated service worker.
